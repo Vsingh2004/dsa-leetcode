@@ -14,15 +14,20 @@ public:
             if(i < 0) break;
 
             int end = i;
-            while(i>=0 && s[i] != ' '){
+
+            while(i >= 0 && s[i] != ' ') {
                 i--;
             }
-            int start = i+1;
+
+            int start = i + 1;
 
             if(!ans.empty()) {
                 ans += ' ';
             }
-            ans += s.substr(start, end-start+1);
+
+            for(int j = start; j <= end; j++) {
+                ans += s[j];
+            }
         }
 
         return ans;
