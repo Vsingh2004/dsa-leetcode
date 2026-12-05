@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [0347-top-k-frequent-elements](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [0155-min-stack](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -392,4 +394,5 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
