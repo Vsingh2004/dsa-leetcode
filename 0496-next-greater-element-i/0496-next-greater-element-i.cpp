@@ -5,24 +5,26 @@ public:
 
         unordered_map<int,int> mp;
 
-        for(int x:nums2){
-             while(!st.empty() && st.top() < x) {
+        int n = nums2.size();
 
-                mp[st.top()] = x;
+        for(int i = n-1; i>=0; i--){
+             while(!st.empty() && st.top() <= nums2[i]){
                 st.pop();
             }
 
-            st.push(x);
+            if(st.empty()){
+                mp[nums2[i]] = -1;
+            }else{
+                mp[nums2[i]] = st.top();
+            }
+
+            st.push(nums2[i]);
         }
 
         vector<int> ans;
 
         for(int x: nums1){
-            if(mp.find(x) != mp.end()){
-                ans.push_back(mp[x]);
-            }else{
-                ans.push_back(-1);
-            }
+            ans.push_back(mp[x]);
         }
 
         return ans;
