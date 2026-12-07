@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [0643-maximum-average-subarray-i](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0258-add-digits) |
+| [0735-asteroid-collision](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0735-asteroid-collision) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2105-watering-plants-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [0234-palindrome-linked-list](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/Vsingh2004/dsa-leetcode/tree/master/0735-asteroid-collision) |
 | [1021-remove-outermost-parentheses](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
