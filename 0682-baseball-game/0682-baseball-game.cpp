@@ -1,34 +1,36 @@
+
 class Solution {
 public:
     int calPoints(vector<string>& operations) {
-        stack<string> st;
+        stack<int> st;
 
-        for(string x: operations){
-            if(x == "+"){
-                stack<string> copy = st;
+        for(string x : operations) {
 
-                int prevSum = stoi(copy.top());
-                copy.pop();
-                prevSum += stoi(copy.top());
-
-
-                st.push(to_string(prevSum));
-            }else if(x == "C"){
+            if(x == "+") {
+                int second = st.top();
                 st.pop();
-            }else if(x == "D"){
-                int temp = 2* stoi(st.top());
-                string ans = to_string(temp);
-                st.push(ans);
-            }else{
-                st.push(x);
+
+                int first = st.top();
+
+                st.push(second);
+                st.push(first + second);
+
+            } 
+            else if(x == "C") {
+                st.pop();
+            } 
+            else if(x == "D") {
+                st.push(2 * st.top());
+            } 
+            else {
+                st.push(stoi(x));
             }
         }
 
         int sum = 0;
 
-        while(!st.empty()){
-            sum += stoi(st.top());
-
+        while(!st.empty()) {
+            sum += st.top();
             st.pop();
         }
 
