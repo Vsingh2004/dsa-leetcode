@@ -10,9 +10,10 @@ public:
         }
 
         for(int i=0; i<n; i++){
-            nums[mp[operations[i][0]]] = operations[i][1];
+            int index = mp[operations[i][0]];
+            nums[index] = operations[i][1];
 
-            mp[operations[i][1]] = mp[operations[i][0]];
+            mp[operations[i][1]] = index;
             mp.erase(operations[i][0]);
 
         }
