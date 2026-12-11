@@ -11,30 +11,31 @@
 class Solution {
 public:
     ListNode* removeNodes(ListNode* head) {
-        stack<int> st;
-        ListNode* ans = NULL;
+        if(head == NULL && head->next == NULL) return head;
+        stack<ListNode*> st;
 
         ListNode *temp = head;
 
         while(temp){
-            while(!st.empty() && st.top() < temp->val){
+            while(!st.empty() && st.top()->val < temp->val){
                 st.pop();
             }
 
-            st.push(temp->val);
+            st.push(temp);
             temp = temp->next;
         }
 
-        while(!st.empty()){
-            ListNode *newNode = new ListNode(st.top());
+        ListNode *ansHead = NULL;
 
-            newNode->next = ans;
-            ans = newNode;
+        while(!st.empty()){
+            
+            st.top()->next = ansHead;
+            ansHead = st.top();
 
             st.pop();
         }
 
-        return ans;
+        return ansHead;
 
     }
 };
