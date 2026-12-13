@@ -20,10 +20,10 @@ public:
         string ans = "";
 
         while(!st.empty()) {
-            auto p = st.top();
+            ans.append(st.top().second, st.top().first);
+            
             st.pop();
 
-            ans.append(p.second, p.first);
         }
 
         reverse(ans.begin(), ans.end());
