@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [1512-number-of-good-pairs](https://github.com/Vsingh2004/dsa-leetcode/tree/master/1512-number-of-good-pairs) |
 | [3360-stone-removal-game](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2299-strong-password-checker-ii](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2299-strong-password-checker-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - (https://githu
 | [2295-replace-elements-in-an-array](https://github.com/Vsingh2004/dsa-leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Vsingh2004/dsa-leetcode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
